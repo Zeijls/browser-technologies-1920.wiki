@@ -5,7 +5,7 @@ You are using Chrome 80 on a HTC Nexus 9 running Android 7.1.1
 
 Bij de Web App van WAFS werkt alles goed, alleen duurde de API wat langer met laden. De loadingstate haperde op het einde een beetje.
 
-![nokia](https://user-images.githubusercontent.com/45422060/76532600-2140c480-6477-11ea-9ed0-5648887ec584.png)
+![ipod](https://user-images.githubusercontent.com/45422060/76532991-ad52ec00-6477-11ea-8bd1-8e3aa21b95a8.png)
 
 
 ### Nokia Lumia 
