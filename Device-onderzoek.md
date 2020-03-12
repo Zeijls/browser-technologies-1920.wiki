@@ -1,4 +1,4 @@
-## Browser devices
+## Device devices
 ### HTC Nexus tablet
 You are using Chrome 80 on a HTC Nexus 9 running Android 7.1.1
 > Mozilla/5.0 (Linux; Android 7.1.1; Nexus 9) Apple Webkit/537.36 (KHTML, like Gecko) Chrome/80.0.3987.132 Safari/537.36
