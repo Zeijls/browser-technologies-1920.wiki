@@ -5,7 +5,7 @@ You are using Chrome 80 on a HTC Nexus 9 running Android 7.1.1
 
 Bij de Web App van WAFS werkt alles goed, alleen duurde de API wat langer met laden. De loadingstate haperde op het einde een beetje.
 
-![ipod](https://user-images.githubusercontent.com/45422060/76532991-ad52ec00-6477-11ea-8bd1-8e3aa21b95a8.png)
+![iPod ](docs/img/ipod.png)
 
 
 ### Nokia Lumia 
@@ -22,4 +22,5 @@ Voor de Web App van de OBA is dit precies hetzelfde verhaal.
 You are on an Apple IPod touch running ios 6.1.3
 > Mozilla/5.0 (iPod; CPU iPhone OS 6_1_3 like Mac OS X) AppleWebKit/536.26 (KHTML, like Gecko) Version/6.0 Mobile/10B329 Safari/8536.25
 
+Bij het bekijken van de Web App op de iPod wat precies hetzelfde verhaal als bij de Nokia Lumnia, alleen de titel en subtitel.
 
