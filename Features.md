@@ -45,11 +45,37 @@ Voor nu moet ik vooral zo doorgaan omdat het contrast duidelijk te zien is. Zodr
 [Check my Colours](https://www.checkmycolours.com/)
 
 ## 4. Muis en trackpad werkt niet
+Op dit moment werkt de Web App erg goed zonder muis en trackpad. Dit komt omdat de schilderijen de enige linkjes in de overzichtspagina zijn. Zodra je er een selecteert en naar de detailpagina navigeert is de link "Terug naar het overzicht" de enige link. 
+
+### Oplossing
+Voor nu hoef ik hier geen oplossing voor te bedenken. Voor in de toekomst wil ik een filteroptie toevoegen waarbij je kan kiezen tussen een aantal schilders. Het is belangrijk dat deze boven de resultaten komt te staan zodat je hier met de tab eerder bij komt. Verder is het belangrijk om een goede semantische HTML te hebben. Het zou ook handig zijn om een skip content link te activeren zodra de gebruiker met de tab door de website browst. Hierdoor kan hij meteen door naar de footer. Als de website wat gecompliceerder wordt is het een goed idee om met (Focus & onblur) en (onmouse over & out) te werken. 
 
 ## 5. Breedband internet uitzetten
+Om sloom internet in te stellen in de website ga je naar inspecteren > network > online en selecteer je slow 3G.
+Zodra ik het slow 3g activeer op mijn website worden de afbeeldingen nog steeds tegelijk weergegeven. De loading state doet er wel wat langer over. Voor de detailpagina duurt het een stuk langer voordat de pagina wordt geladen en zie je eerst een aantal seconde een rood vlak. 
+
+### Oplossing
+Het is belangrijk om feedback te geven zodra de pagina aan het laden is. Op dit moment gebeurt dit bij het laden van de overzichtspagina, maar nog niet bij de detailpagina. Ik had verwacht dat de afbeeldingen 1 voor 1 zouden worden geladen en er een popcorn effect zou optreden. Dit is tot mijn verbazing niet het geval, toch zou ik hier in de toekomst meer aandacht aan kunnen besteden met het UI skeleton. 
 
 ## 6. Javascript (volledig)
+De javascript uitzetten doe je door in de devtool bar van Chrome > javascript disable. 
+Zodra ik de javascript van de website volledig uitzet gebeurt er in principe niets meer. Dit komt doordat alle data wordt geladen aan de hand van javascript. 
 
-## 7. Cookies niet accepteren
+### Oplossing
+Veel content die op dit moment mist zou ook zonder javascript kunnen worden geladen door middel van Server Site Renderen. 
 
-## 8. LocalStorage doet het niet
+## 7. LocalStorage en Cookies uitschakelen
+Door de cookies uit te schakelen wordt direct ook de local storage uitgeschakelt. Dit door je door in de devtoolbar van Chrome > disable cookies.
+
+In principe veranderd er niets in de website en werken alle features nog hetzelfde als toen de cookies wel aanstonden. 
+
+### Oplossing
+Voor nu is er eigenlijk niets om te verbeteren. Zodra ik mijn data opsla in local Storage wordt dit wel een probleem. Als ik de local storage los zou kunnen uitschakelen van de cookies zou de Web App wel kunnen werken zonder cookies. 
+
+Het is nog belangrijk om te weten dat:
+* Cookies zijn server site
+* Local Server is client site
+
+
+
+
