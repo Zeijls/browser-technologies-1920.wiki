@@ -7,7 +7,7 @@ Voor deze oefening moesten we in groepjes van 6 studenten alle 8 features onderv
 *  Beschrijf hoe je dit kan fiksen
 
 Vervolgens hebben wij de volgende poster gemaakt met onze bevindingen;
-![PosterFeatures](https://user-images.githubusercontent.com/45422060/76599380-32d0ad80-6505-11ea-8743-ec2b5946bd9f.jpeg)
+<img width="836" alt="PosterFeatures" src="https://user-images.githubusercontent.com/45422060/76774266-fa9aca80-67a3-11ea-9b0d-f2ae58404c1f.png">
 
 ## 1. Afbeeldingen uitzetten
 Zodra ik alle images disable in de devtoolbar van chrome valt het hele concept van de website op de overzichtspagina weg. Ik kan vanaf hier niet meer verder klikken naar een detailpagina doordat de link om de afbeelding staat. Voor de detailpagina geld het zelfde verhaal.
