@@ -25,8 +25,8 @@ Om de custom fonts uit te schakelen heb ik een extensie van Chrome gedownload ge
 
 Voor mijn Web App geeft dit niet veel problemen. Ik heb 2 fallback fonts en het huidige font is een Websave font. Zodra ik de Font Blocker activeer worden de titel en subtitel een stukje kleiner. Het verschil is zodanig klein dat ik dit niet als storend ervaar. In principe is alleen de styling bold van het element verwijderd.  Hieronder is het verschil weergegeven;
 
-![Font Blocker Uit](/docs/img/fontBlockerOff.png)
-![Font Blocker Aan](/docs/img/fontBlockerOn.png)
+<img width="578" alt="fontBlockerOff" src="https://user-images.githubusercontent.com/45422060/76773846-67fa2b80-67a3-11ea-948e-b953a8d1c492.png">
+<img width="585" alt="fontBlockerOn" src="https://user-images.githubusercontent.com/45422060/76773802-57e24c00-67a3-11ea-978a-7065549bc442.png">
 
 ### Oplossing
 Om dit op te lossen is in dit geval weinig nodig. Het is belangrijk om een fallback font te hebben. Deze is in de code aanwezig. Verder is het belangrijk om jezelf af te vragen of dit custom font daadwerkelijk een goede toevoeging is voor de website. Het komt vaak voor dat het door jou aangegeven font niet in alle browsers wordt weergegeven. Een oplossing is om het font te downloaden waardoor je het kunt meesturen bij het laden van de website.
