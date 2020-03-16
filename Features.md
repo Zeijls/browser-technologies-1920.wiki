@@ -17,7 +17,7 @@ Het is belangrijk om de afbeeldingen een alt attribute te geven met een goede om
 
 Verder zou ik het element waar de image in staat en width en een height geven zodat het UI skeleton niet steeds aanpast zodra er meer content wordt geladen, anders kan dit als vervelend worden ervaren.
 
-![Overzichtspagina Afbeeldingen Disable](/docs/img/afbeeldingDisable.png)
+<img width="1440" alt="afbeeldingDisable" src="https://user-images.githubusercontent.com/45422060/76773684-2c5f6180-67a3-11ea-924c-f4fa57a5a800.png">
 
 ## 2. Custom Fonts uitzetten
 Om de custom fonts uit te schakelen heb ik een extensie van Chrome gedownload genaamd Font Blocker;
@@ -36,7 +36,7 @@ Voor het testen heb ik een extensie van Chrome gebruikt genaamd Color Blinding;
 [Color Blinding](https://chrome.google.com/webstore/detail/colorblinding/dgbgleaofjainknadoffbjkclicbbgaa/related)
 
 De extensie heeft verschillende opties die je kunt selecteren voor de soorten kleurenblindheid;
-![Color Blinding](/docs/img/ColorBlinding.png)
+<img width="438" alt="ColorBlinding" src="https://user-images.githubusercontent.com/45422060/76773738-413bf500-67a3-11ea-8d30-f4cdbe0bf9aa.png">
 
 Zodra ik de extensie Color Blinding activeer op de homepage gebeurt er vrij weinig. Ik heb alle verschillende opties uitgeprobeerd, maar er zijn geen veranderingen. Als ik deze zelfde test uitvoer op de detailpagina veranderen de kleuren in het schilderij samen met de achtergrond kleur van het artikel. Ten alle tijden blijft het contrast groot genoeg om duidelijk de verschillen te kunnen zien. 
 
